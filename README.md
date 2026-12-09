@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/f321cf46-17f0-4f6b-be78-46933d32d8d2?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Carte de charge PMP — version KHEPRI empilable
 
 Chargeur USB-C EPR 240 W dérivé du design TI **PMP41115** (TPS26750 + BQ25756),
